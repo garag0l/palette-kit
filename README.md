@@ -1,16 +1,21 @@
 # Palette Kit
 
-**A brand color or a one-word mood → a full, accessibility-checked palette: brand, neutrals, dark mode and semantic colors, with WCAG contrast baked in, plus CSS variables and an SVG swatch sheet.**
+Turn a brand color or a mood into a full color palette, with dark mode, CSS variables and WCAG contrast checks.
 
-[![CI](https://github.com/garag0l/palette-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/garag0l/palette-kit/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Works with Claude Code](https://img.shields.io/badge/works%20with-Claude%20Code-d97757)](https://claude.com/claude-code)
-[![Works with Claude.app](https://img.shields.io/badge/works%20with-Claude.app-d97757)](https://claude.ai)
-[![GitHub stars](https://img.shields.io/github/stars/garag0l/palette-kit?style=flat)](https://github.com/garag0l/palette-kit/stargazers)
+[![CI](https://github.com/garag0l/palette-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/garag0l/palette-kit/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme-dark.svg">
+  <img src="docs/readme-light.svg" width="760" alt="Six colors generated from the word sunset, with their hex codes">
+</picture>
+
+```bash
+npx skills add garag0l/palette-kit
+```
+
+That adds it to Claude Code and other coding agents as a skill. [Other ways to install](#install)
 
 A Claude skill that turns "what colors should I use?" into a palette you can actually ship. Give it a hex code you already have, or just a vibe, and get every role a site or app needs — not three swatches you still have to build around.
-
-![A color palette generated from a vibe, with brand, neutral and semantic rows](docs/demo.svg)
 
 ## Why this exists
 
@@ -94,6 +99,14 @@ Limits: this makes a coherent, accessible starting palette — it does not know 
 ## Contributing
 
 Issues and pull requests welcome: a vibe to add, a scheme, a better neutral ramp, a colorblind-safe check. Keep the script standard-library-only and offline.
+
+## More from Murat Bekgi
+
+- [readme-hero](https://github.com/garag0l/readme-hero): animated terminal for a README
+- [squeegee](https://github.com/garag0l/squeegee): before and after images for a README
+- [sincerely](https://github.com/garag0l/sincerely): does this sound like AI?
+
+I'm a penetration tester and write about security at [muratbekgi.com](https://muratbekgi.com).
 
 ## License
 
